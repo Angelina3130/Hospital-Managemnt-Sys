@@ -1,5 +1,21 @@
 # HospitalManagementSystem3
 
+# Hospital Management System
+
+A web-based hospital appointment booking system built using Angular.
+
+## Features
+- Patients can enter their details and book appointments
+- Doctor dashboard to manage appointment requests
+- Doctor can confirm or cancel appointments
+- Patient dashboard shows appointment status
+
+## Technologies Used
+- Angular
+- TypeScript
+- HTML
+- CSS
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
 
 ## Development server
